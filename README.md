@@ -47,6 +47,35 @@ for potongan in lafal.potongan(teks_panjang):   # per kalimat, supaya cepat mula
 
 **Perhatikan lisensinya.** Kamus fonem Indonesia yang diunduh bersifat nonkomersial, dan espeak-ng berlisensi GPL-3.0. Baca [ATRIBUSI.md](ATRIBUSI.md) sebelum menjual atau menyebarkan hasilnya.
 
+## Batasan: model yang telah diuji
+
+Metode ini **hanya terbukti pada versi model di bawah**. Model atau versi lain harus diuji dulu, karena hasilnya bergantung pada bunyi yang pernah dipelajari modelnya.
+
+| Model | Versi yang diuji | Hasil |
+|---|---|---|
+| [Kitten TTS 2 Mini](https://huggingface.co/KittenML/kitten-tts-2-mini) | ONNX int8, revisi `8e89ae2a` | **Berhasil**, 5 suara didukung |
+| [Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) | v1.0 PyTorch, revisi `f3ff3571` | **Bergantung suaranya**, 4 suara didukung |
+| [Piper](https://github.com/OHF-Voice/piper1-gpl) `en_US-amy-medium` | ONNX | **Gagal**: sekitar 18% huruf salah, dan pemetaan fonem tidak menolong |
+
+Piper `id_ID-news_tts-medium` juga diukur, tetapi hanya sebagai pembanding karena memang dilatih dengan bahasa Indonesia.
+
+**Suara yang telah diuji:**
+
+| Tahap | Kitten | Kokoro |
+|---|---|---|
+| Uji terkunci, didukung paket | Eleanor, Grace, Serena, Diana, Otis | George, Daniel, Jessica, Adam |
+| Uji terkunci, tidak didukung | – | Heart (6,9% huruf salah dan aksennya masih kuat) |
+| Penyaringan 25 kalimat saja | Martha, Iris, Edith, Vincent, Max, Danny | 22 suara Inggris lainnya, dengan 2,4% sampai 12,3% huruf salah |
+
+Batasan lain:
+
+- Jessica dan Adam disukai pendengar, tetapi sekitar 5% hurufnya salah menurut Whisper.
+- Yang diuji hanya suara Inggris. Suara bahasa lain, kloning suara, dan pelatihan ulang tidak termasuk.
+- Aksen Inggris masih terdengar, terutama pada *r* sebelum konsonan seperti "pergi".
+- Pendengarnya baru satu orang, dan pengukurannya memakai satu pengenal suara.
+- Angka, jam, uang, dan singkatan belum diuji dengan suara ini.
+- Paket baru dicoba di Windows dengan Python 3.11.
+
 ## Isi repo
 
 | Folder | Isi |
