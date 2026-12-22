@@ -69,7 +69,7 @@ Piper `id_ID-news_tts-medium` juga diukur, tetapi hanya sebagai pembanding karen
 
 Batasan lain:
 
-- Jessica dan Adam disukai pendengar, tetapi sekitar 5% hurufnya salah menurut Whisper.
+- Jessica adalah pilihan pertama pendengar, tetapi sekitar 5% hurufnya salah menurut Whisper. Suara yang enak didengar belum tentu yang paling jelas.
 - Yang diuji hanya suara Inggris. Suara bahasa lain, kloning suara, dan pelatihan ulang tidak termasuk.
 - Aksen Inggris masih terdengar, terutama pada *r* sebelum konsonan seperti "pergi".
 - Pendengarnya baru satu orang, dan pengukurannya memakai satu pengenal suara.
