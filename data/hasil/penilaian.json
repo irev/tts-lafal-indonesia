@@ -1,0 +1,1364 @@
+[
+ {
+  "id": "suara-1",
+  "jenis": "suara",
+  "judul": "Suara 1",
+  "suara": "diana+potong",
+  "klip": [
+   {
+    "label": "",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues/diana+potong/001-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Burung kenari itu bernyanyi nyaring di ranting pohon mangga.",
+    "versi": "pepet/kues/diana+potong/002-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Kamu ada meeting dengan tim marketing jam dua, jangan lupa bawa laptop.",
+    "versi": "pepet/kues/diana+potong/003-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Filenya sudah aku download, tinggal diupload ke website kantor.",
+    "versi": "pepet/kues/diana+potong/004-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Budi, Ningsih, dan Michael mendengarkan Spotify di Yogyakarta.",
+    "versi": "pepet/kues/diana+potong/005-1.wav"
+   }
+  ],
+  "jawaban": {
+   "kejelasan": "5",
+   "campuran": "5",
+   "desis": "Sedikit",
+   "tempo": "Terlalu cepat",
+   "kealamian": "4",
+   "inggris": "5",
+   "indonesia": "4",
+   "aksen": "Sedikit",
+   "lama": "Mungkin",
+   "pakai": "Ya",
+   "janggal": "t / p / k, c / j, r"
+  }
+ },
+ {
+  "id": "suara-2",
+  "jenis": "suara",
+  "judul": "Suara 2",
+  "suara": "grace+potong",
+  "klip": [
+   {
+    "label": "",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues/grace+potong/001-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Burung kenari itu bernyanyi nyaring di ranting pohon mangga.",
+    "versi": "pepet/kues/grace+potong/002-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Kamu ada meeting dengan tim marketing jam dua, jangan lupa bawa laptop.",
+    "versi": "pepet/kues/grace+potong/003-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Filenya sudah aku download, tinggal diupload ke website kantor.",
+    "versi": "pepet/kues/grace+potong/004-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Budi, Ningsih, dan Michael mendengarkan Spotify di Yogyakarta.",
+    "versi": "pepet/kues/grace+potong/005-1.wav"
+   }
+  ],
+  "jawaban": {
+   "kejelasan": "5",
+   "kealamian": "5",
+   "campuran": "5",
+   "indonesia": "5",
+   "janggal": "r, e pepet, t / p / k",
+   "inggris": "5",
+   "aksen": "Sedikit",
+   "desis": "Sedikit",
+   "tempo": "Pas",
+   "lama": "Ya",
+   "pakai": "Ya"
+  }
+ },
+ {
+  "id": "suara-3",
+  "jenis": "suara",
+  "judul": "Suara 3",
+  "suara": "serena+potong",
+  "klip": [
+   {
+    "label": "",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues/serena+potong/001-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Burung kenari itu bernyanyi nyaring di ranting pohon mangga.",
+    "versi": "pepet/kues/serena+potong/002-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Kamu ada meeting dengan tim marketing jam dua, jangan lupa bawa laptop.",
+    "versi": "pepet/kues/serena+potong/003-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Filenya sudah aku download, tinggal diupload ke website kantor.",
+    "versi": "pepet/kues/serena+potong/004-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Budi, Ningsih, dan Michael mendengarkan Spotify di Yogyakarta.",
+    "versi": "pepet/kues/serena+potong/005-1.wav"
+   }
+  ],
+  "jawaban": {
+   "lama": "Ya",
+   "pakai": "Ya",
+   "kejelasan": "5",
+   "kealamian": "4",
+   "indonesia": "5",
+   "inggris": "5",
+   "campuran": "5",
+   "aksen": "Sedikit",
+   "desis": "Sedikit",
+   "tempo": "Pas",
+   "janggal": "t / p / k"
+  }
+ },
+ {
+  "id": "suara-4",
+  "jenis": "suara",
+  "judul": "Suara 4",
+  "suara": "eleanor+potong",
+  "klip": [
+   {
+    "label": "",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues/eleanor+potong/001-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Burung kenari itu bernyanyi nyaring di ranting pohon mangga.",
+    "versi": "pepet/kues/eleanor+potong/002-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Kamu ada meeting dengan tim marketing jam dua, jangan lupa bawa laptop.",
+    "versi": "pepet/kues/eleanor+potong/003-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Filenya sudah aku download, tinggal diupload ke website kantor.",
+    "versi": "pepet/kues/eleanor+potong/004-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Budi, Ningsih, dan Michael mendengarkan Spotify di Yogyakarta.",
+    "versi": "pepet/kues/eleanor+potong/005-1.wav"
+   }
+  ],
+  "jawaban": {
+   "lama": "Ya",
+   "kejelasan": "5",
+   "kealamian": "5",
+   "aksen": "Sedikit",
+   "desis": "Sedikit",
+   "tempo": "Pas",
+   "pakai": "Ya",
+   "janggal": "r, t / p / k",
+   "indonesia": "5",
+   "inggris": "5",
+   "campuran": "5"
+  }
+ },
+ {
+  "id": "suara-5",
+  "jenis": "suara",
+  "judul": "Suara 5",
+  "suara": "otis+potong",
+  "klip": [
+   {
+    "label": "",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues/otis+potong/001-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Burung kenari itu bernyanyi nyaring di ranting pohon mangga.",
+    "versi": "pepet/kues/otis+potong/002-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Kamu ada meeting dengan tim marketing jam dua, jangan lupa bawa laptop.",
+    "versi": "pepet/kues/otis+potong/003-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Filenya sudah aku download, tinggal diupload ke website kantor.",
+    "versi": "pepet/kues/otis+potong/004-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Budi, Ningsih, dan Michael mendengarkan Spotify di Yogyakarta.",
+    "versi": "pepet/kues/otis+potong/005-1.wav"
+   }
+  ],
+  "jawaban": {
+   "kejelasan": "5",
+   "kealamian": "4",
+   "indonesia": "4",
+   "inggris": "5",
+   "campuran": "5",
+   "aksen": "Sedikit",
+   "desis": "Sedikit",
+   "tempo": "Pas",
+   "lama": "Ya",
+   "pakai": "Ya",
+   "janggal": "t / p / k, r"
+  }
+ },
+ {
+  "id": "suara-7",
+  "jenis": "suara",
+  "judul": "Suara 7",
+  "suara": "kokoro-bm_daniel+potong",
+  "klip": [
+   {
+    "label": "",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues/kokoro-bm_daniel+potong/001-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Burung kenari itu bernyanyi nyaring di ranting pohon mangga.",
+    "versi": "pepet/kues/kokoro-bm_daniel+potong/002-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Kamu ada meeting dengan tim marketing jam dua, jangan lupa bawa laptop.",
+    "versi": "pepet/kues/kokoro-bm_daniel+potong/003-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Filenya sudah aku download, tinggal diupload ke website kantor.",
+    "versi": "pepet/kues/kokoro-bm_daniel+potong/004-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Budi, Ningsih, dan Michael mendengarkan Spotify di Yogyakarta.",
+    "versi": "pepet/kues/kokoro-bm_daniel+potong/005-1.wav"
+   }
+  ],
+  "jawaban": {
+   "kejelasan": "5",
+   "janggal": "t / p / k",
+   "kealamian": "5",
+   "indonesia": "5",
+   "aksen": "Sedikit",
+   "desis": "Sedikit",
+   "tempo": "Pas",
+   "lama": "Ya",
+   "pakai": "Ya",
+   "inggris": "5",
+   "campuran": "5"
+  }
+ },
+ {
+  "id": "suara-8",
+  "jenis": "suara",
+  "judul": "Suara 8",
+  "suara": "kokoro-af_heart+potong",
+  "klip": [
+   {
+    "label": "",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues/kokoro-af_heart+potong/001-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Burung kenari itu bernyanyi nyaring di ranting pohon mangga.",
+    "versi": "pepet/kues/kokoro-af_heart+potong/002-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Kamu ada meeting dengan tim marketing jam dua, jangan lupa bawa laptop.",
+    "versi": "pepet/kues/kokoro-af_heart+potong/003-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Filenya sudah aku download, tinggal diupload ke website kantor.",
+    "versi": "pepet/kues/kokoro-af_heart+potong/004-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Budi, Ningsih, dan Michael mendengarkan Spotify di Yogyakarta.",
+    "versi": "pepet/kues/kokoro-af_heart+potong/005-1.wav"
+   }
+  ],
+  "jawaban": {
+   "aksen": "Kuat",
+   "janggal": "c / j",
+   "lama": "Mungkin",
+   "pakai": "Ya",
+   "tempo": "Pas",
+   "desis": "Mengganggu",
+   "kejelasan": "5",
+   "indonesia": "3",
+   "kealamian": "4",
+   "inggris": "3",
+   "campuran": "4"
+  }
+ },
+ {
+  "id": "suara-9",
+  "jenis": "suara",
+  "judul": "Suara 9",
+  "suara": "kokoro-af_jessica+potong",
+  "klip": [
+   {
+    "label": "",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues/kokoro-af_jessica+potong/001-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Burung kenari itu bernyanyi nyaring di ranting pohon mangga.",
+    "versi": "pepet/kues/kokoro-af_jessica+potong/002-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Kamu ada meeting dengan tim marketing jam dua, jangan lupa bawa laptop.",
+    "versi": "pepet/kues/kokoro-af_jessica+potong/003-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Filenya sudah aku download, tinggal diupload ke website kantor.",
+    "versi": "pepet/kues/kokoro-af_jessica+potong/004-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Budi, Ningsih, dan Michael mendengarkan Spotify di Yogyakarta.",
+    "versi": "pepet/kues/kokoro-af_jessica+potong/005-1.wav"
+   }
+  ],
+  "jawaban": {
+   "kejelasan": "5",
+   "desis": "Tidak",
+   "kealamian": "5",
+   "indonesia": "5",
+   "inggris": "5",
+   "aksen": "Sedikit",
+   "tempo": "Pas",
+   "campuran": "5",
+   "janggal": "r, t / p / k",
+   "lama": "Ya",
+   "pakai": "Ya"
+  }
+ },
+ {
+  "id": "suara-10",
+  "jenis": "suara",
+  "judul": "Suara 10",
+  "suara": "kokoro-am_adam+potong",
+  "klip": [
+   {
+    "label": "",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues/kokoro-am_adam+potong/001-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Burung kenari itu bernyanyi nyaring di ranting pohon mangga.",
+    "versi": "pepet/kues/kokoro-am_adam+potong/002-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Kamu ada meeting dengan tim marketing jam dua, jangan lupa bawa laptop.",
+    "versi": "pepet/kues/kokoro-am_adam+potong/003-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Filenya sudah aku download, tinggal diupload ke website kantor.",
+    "versi": "pepet/kues/kokoro-am_adam+potong/004-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Budi, Ningsih, dan Michael mendengarkan Spotify di Yogyakarta.",
+    "versi": "pepet/kues/kokoro-am_adam+potong/005-1.wav"
+   }
+  ],
+  "jawaban": {
+   "desis": "Sedikit",
+   "tempo": "Pas",
+   "pakai": "Mungkin",
+   "lama": "Ya",
+   "janggal": "t / p / k, r",
+   "indonesia": "4",
+   "kejelasan": "5",
+   "kealamian": "4",
+   "inggris": "5",
+   "campuran": "5",
+   "aksen": "Sedikit"
+  }
+ },
+ {
+  "id": "suara-11",
+  "jenis": "suara",
+  "judul": "Suara 11",
+  "suara": "kokoro-bm_george+potong",
+  "klip": [
+   {
+    "label": "",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues/kokoro-bm_george+potong/001-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Burung kenari itu bernyanyi nyaring di ranting pohon mangga.",
+    "versi": "pepet/kues/kokoro-bm_george+potong/002-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Kamu ada meeting dengan tim marketing jam dua, jangan lupa bawa laptop.",
+    "versi": "pepet/kues/kokoro-bm_george+potong/003-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Filenya sudah aku download, tinggal diupload ke website kantor.",
+    "versi": "pepet/kues/kokoro-bm_george+potong/004-1.wav"
+   },
+   {
+    "label": "",
+    "teks": "Budi, Ningsih, dan Michael mendengarkan Spotify di Yogyakarta.",
+    "versi": "pepet/kues/kokoro-bm_george+potong/005-1.wav"
+   }
+  ],
+  "jawaban": {
+   "kejelasan": "5",
+   "kealamian": "5",
+   "indonesia": "5",
+   "inggris": "5",
+   "campuran": "5",
+   "aksen": "Tidak ada",
+   "desis": "Tidak",
+   "lama": "Ya",
+   "pakai": "Ya",
+   "tempo": "Terlalu lambat"
+  }
+ },
+ {
+  "id": "halus-1",
+  "jenis": "halus",
+  "judul": "Pasangan baru 1",
+  "suara": "grace",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Petani itu punya tiga kerbau.",
+    "versi": "desis/2-grace-potong.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Petani itu punya tiga kerbau.",
+    "versi": "desis/2-grace-halus.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B",
+   "desis": "Sudah hilang"
+  }
+ },
+ {
+  "id": "halus-2",
+  "jenis": "halus",
+  "judul": "Pasangan baru 2",
+  "suara": "serena",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Tadi pagi kami minum kopi panas.",
+    "versi": "desis/1-serena-halus.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Tadi pagi kami minum kopi panas.",
+    "versi": "desis/1-serena-potong.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B",
+   "desis": "Sedikit"
+  }
+ },
+ {
+  "id": "halus-3",
+  "jenis": "halus",
+  "judul": "Pasangan baru 3",
+  "suara": "eleanor",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Petani itu punya tiga kerbau.",
+    "versi": "desis/2-eleanor-halus.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Petani itu punya tiga kerbau.",
+    "versi": "desis/2-eleanor-potong.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "A",
+   "desis": "Sudah hilang"
+  }
+ },
+ {
+  "id": "halus-4",
+  "jenis": "halus",
+  "judul": "Pasangan baru 4",
+  "suara": "diana",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Teman saya lupa password akunnya.",
+    "versi": "desis/5-diana-potong.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Teman saya lupa password akunnya.",
+    "versi": "desis/5-diana-halus.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B",
+   "desis": "Sedikit"
+  }
+ },
+ {
+  "id": "halus-5",
+  "jenis": "halus",
+  "judul": "Pasangan baru 5",
+  "suara": "eleanor",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Teman saya lupa password akunnya.",
+    "versi": "desis/5-eleanor-halus.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Teman saya lupa password akunnya.",
+    "versi": "desis/5-eleanor-potong.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "A",
+   "desis": "Sudah hilang"
+  }
+ },
+ {
+  "id": "halus-6",
+  "jenis": "halus",
+  "judul": "Pasangan baru 6",
+  "suara": "diana",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Petani itu punya tiga kerbau.",
+    "versi": "desis/2-diana-potong.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Petani itu punya tiga kerbau.",
+    "versi": "desis/2-diana-halus.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B",
+   "desis": "Sudah hilang"
+  }
+ },
+ {
+  "id": "halus-7",
+  "jenis": "halus",
+  "judul": "Pasangan baru 7",
+  "suara": "otis",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Petani itu punya tiga kerbau.",
+    "versi": "desis/2-otis-halus.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Petani itu punya tiga kerbau.",
+    "versi": "desis/2-otis-potong.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "A",
+   "desis": "Sudah hilang"
+  }
+ },
+ {
+  "id": "halus-8",
+  "jenis": "halus",
+  "judul": "Pasangan baru 8",
+  "suara": "grace",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Kakek pergi ke pasar naik kereta.",
+    "versi": "desis/4-grace-halus.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Kakek pergi ke pasar naik kereta.",
+    "versi": "desis/4-grace-potong.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "A",
+   "desis": "Sedikit"
+  }
+ },
+ {
+  "id": "halus-9",
+  "jenis": "halus",
+  "judul": "Pasangan baru 9",
+  "suara": "otis",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Tadi pagi kami minum kopi panas.",
+    "versi": "desis/1-otis-potong.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Tadi pagi kami minum kopi panas.",
+    "versi": "desis/1-otis-halus.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "Sama saja",
+   "desis": "Sedikit"
+  }
+ },
+ {
+  "id": "halus-10",
+  "jenis": "halus",
+  "judul": "Pasangan baru 10",
+  "suara": "serena",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Petani itu punya tiga kerbau.",
+    "versi": "desis/2-serena-potong.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Petani itu punya tiga kerbau.",
+    "versi": "desis/2-serena-halus.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B",
+   "desis": "Sudah hilang"
+  }
+ },
+ {
+  "id": "tempo-1",
+  "jenis": "tempo",
+  "judul": "Tempo 1",
+  "suara": "diana",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "desis/tempo0-100.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "desis/tempo0-90.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B"
+  }
+ },
+ {
+  "id": "tempo-2",
+  "jenis": "tempo",
+  "judul": "Tempo 2",
+  "suara": "diana",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Kamu ada meeting dengan tim marketing jam dua, jangan lupa bawa laptop.",
+    "versi": "desis/tempo2-90.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Kamu ada meeting dengan tim marketing jam dua, jangan lupa bawa laptop.",
+    "versi": "desis/tempo2-100.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "Sama saja"
+  }
+ },
+ {
+  "id": "tempo-3",
+  "jenis": "tempo",
+  "judul": "Tempo 3",
+  "suara": "diana",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Budi, Ningsih, dan Michael mendengarkan Spotify di Yogyakarta.",
+    "versi": "desis/tempo4-90.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Budi, Ningsih, dan Michael mendengarkan Spotify di Yogyakarta.",
+    "versi": "desis/tempo4-100.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "A"
+  }
+ },
+ {
+  "id": "akhir-1",
+  "jenis": "kakhir",
+  "judul": "Akhir kata 1",
+  "suara": "serena",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Bapak tidak naik ojek.",
+    "versi": "pepet/akhir/serena+halus+akhir2/002-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Bapak tidak naik ojek.",
+    "versi": "pepet/akhir/serena+halus/002-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "A",
+   "kejelasan": "Ya"
+  }
+ },
+ {
+  "id": "akhir-2",
+  "jenis": "kakhir",
+  "judul": "Akhir kata 2",
+  "suara": "eleanor",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Anak itu sakit perut.",
+    "versi": "pepet/akhir/eleanor+halus/003-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Anak itu sakit perut.",
+    "versi": "pepet/akhir/eleanor+halus+akhir2/003-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B",
+   "kejelasan": "Ya"
+  }
+ },
+ {
+  "id": "akhir-3",
+  "jenis": "kakhir",
+  "judul": "Akhir kata 3",
+  "suara": "eleanor",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Adik masak sup hangat.",
+    "versi": "pepet/akhir/eleanor+halus/004-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Adik masak sup hangat.",
+    "versi": "pepet/akhir/eleanor+halus+akhir2/004-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B",
+   "kejelasan": "Hilang"
+  }
+ },
+ {
+  "id": "akhir-4",
+  "jenis": "kakhir",
+  "judul": "Akhir kata 4",
+  "suara": "diana",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Kakek duduk di dekat pintu.",
+    "versi": "pepet/akhir/diana+halus+laju90/001-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Kakek duduk di dekat pintu.",
+    "versi": "pepet/akhir/diana+halus+akhir2+laju90/001-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "Sama saja",
+   "kejelasan": "Hilang"
+  }
+ },
+ {
+  "id": "akhir-5",
+  "jenis": "kakhir",
+  "judul": "Akhir kata 5",
+  "suara": "grace",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Rak buku itu rusak.",
+    "versi": "pepet/akhir/grace+halus/005-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Rak buku itu rusak.",
+    "versi": "pepet/akhir/grace+halus+akhir2/005-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "Sama saja",
+   "kejelasan": "Ya"
+  }
+ },
+ {
+  "id": "akhir-6",
+  "jenis": "kakhir",
+  "judul": "Akhir kata 6",
+  "suara": "otis",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Bapak tidak naik ojek.",
+    "versi": "pepet/akhir/otis+halus+akhir2/002-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Bapak tidak naik ojek.",
+    "versi": "pepet/akhir/otis+halus/002-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "Sama saja",
+   "kejelasan": "Ya"
+  }
+ },
+ {
+  "id": "akhir-7",
+  "jenis": "kakhir",
+  "judul": "Akhir kata 7",
+  "suara": "grace",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Tidak banyak yang sempat datang.",
+    "versi": "pepet/akhir/grace+halus/006-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Tidak banyak yang sempat datang.",
+    "versi": "pepet/akhir/grace+halus+akhir2/006-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "Sama saja",
+   "kejelasan": "Ya"
+  }
+ },
+ {
+  "id": "akhir-8",
+  "jenis": "kakhir",
+  "judul": "Akhir kata 8",
+  "suara": "serena",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Rak buku itu rusak.",
+    "versi": "pepet/akhir/serena+halus/005-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Rak buku itu rusak.",
+    "versi": "pepet/akhir/serena+halus+akhir2/005-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B",
+   "kejelasan": "Ya"
+  }
+ },
+ {
+  "id": "akhir-9",
+  "jenis": "kakhir",
+  "judul": "Akhir kata 9",
+  "suara": "diana",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Adik masak sup hangat.",
+    "versi": "pepet/akhir/diana+halus+akhir2+laju90/004-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Adik masak sup hangat.",
+    "versi": "pepet/akhir/diana+halus+laju90/004-1.wav"
+   }
+  ],
+  "jawaban": {
+   "kejelasan": "Ya",
+   "pilihan": "A"
+  }
+ },
+ {
+  "id": "akhir-10",
+  "jenis": "kakhir",
+  "judul": "Akhir kata 10",
+  "suara": "otis",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Rak buku itu rusak.",
+    "versi": "pepet/akhir/otis+halus+akhir2/005-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Rak buku itu rusak.",
+    "versi": "pepet/akhir/otis+halus/005-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "Sama saja",
+   "kejelasan": "Ya"
+  }
+ },
+ {
+  "id": "george-1",
+  "jenis": "tempo3",
+  "judul": "Tempo suara pria 1",
+  "suara": "george",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues/kokoro-bm_george+halus+akhir+laju115/001-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues/kokoro-bm_george+halus+akhir+laju108/001-1.wav"
+   },
+   {
+    "label": "C",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues/kokoro-bm_george+halus+akhir/001-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B"
+  }
+ },
+ {
+  "id": "george-2",
+  "jenis": "tempo3",
+  "judul": "Tempo suara pria 2",
+  "suara": "george",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Kamu ada meeting dengan tim marketing jam dua, jangan lupa bawa laptop.",
+    "versi": "pepet/kues/kokoro-bm_george+halus+akhir+laju115/003-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Kamu ada meeting dengan tim marketing jam dua, jangan lupa bawa laptop.",
+    "versi": "pepet/kues/kokoro-bm_george+halus+akhir/003-1.wav"
+   },
+   {
+    "label": "C",
+    "teks": "Kamu ada meeting dengan tim marketing jam dua, jangan lupa bawa laptop.",
+    "versi": "pepet/kues/kokoro-bm_george+halus+akhir+laju108/003-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "C"
+  }
+ },
+ {
+  "id": "george-3",
+  "jenis": "tempo3",
+  "judul": "Tempo suara pria 3",
+  "suara": "george",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Budi, Ningsih, dan Michael mendengarkan Spotify di Yogyakarta.",
+    "versi": "pepet/kues/kokoro-bm_george+halus+akhir/005-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Budi, Ningsih, dan Michael mendengarkan Spotify di Yogyakarta.",
+    "versi": "pepet/kues/kokoro-bm_george+halus+akhir+laju108/005-1.wav"
+   },
+   {
+    "label": "C",
+    "teks": "Budi, Ningsih, dan Michael mendengarkan Spotify di Yogyakarta.",
+    "versi": "pepet/kues/kokoro-bm_george+halus+akhir+laju115/005-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B"
+  }
+ },
+ {
+  "id": "desis-1",
+  "jenis": "desis",
+  "judul": "Pasangan 1",
+  "suara": "eleanor",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Kakek pergi ke pasar naik kereta.",
+    "versi": "desis/4-eleanor-asli.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Kakek pergi ke pasar naik kereta.",
+    "versi": "desis/4-eleanor-potong.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "Sama saja"
+  }
+ },
+ {
+  "id": "desis-2",
+  "jenis": "desis",
+  "judul": "Pasangan 2",
+  "suara": "serena",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Telur itu tidak pecah.",
+    "versi": "desis/0-serena-potong.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Telur itu tidak pecah.",
+    "versi": "desis/0-serena-asli.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "Sama saja"
+  }
+ },
+ {
+  "id": "desis-3",
+  "jenis": "desis",
+  "judul": "Pasangan 3",
+  "suara": "serena",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Tadi pagi kami minum kopi panas.",
+    "versi": "desis/1-serena-asli.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Tadi pagi kami minum kopi panas.",
+    "versi": "desis/1-serena-potong.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B"
+  }
+ },
+ {
+  "id": "desis-4",
+  "jenis": "desis",
+  "judul": "Pasangan 4",
+  "suara": "diana",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Kakek pergi ke pasar naik kereta.",
+    "versi": "desis/4-diana-asli.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Kakek pergi ke pasar naik kereta.",
+    "versi": "desis/4-diana-potong.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "Sama saja"
+  }
+ },
+ {
+  "id": "desis-5",
+  "jenis": "desis",
+  "judul": "Pasangan 5",
+  "suara": "grace",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Tolong tutup pintu depan.",
+    "versi": "desis/3-grace-potong.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Tolong tutup pintu depan.",
+    "versi": "desis/3-grace-asli.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "Sama saja"
+  }
+ },
+ {
+  "id": "desis-6",
+  "jenis": "desis",
+  "judul": "Pasangan 6",
+  "suara": "otis",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Tadi pagi kami minum kopi panas.",
+    "versi": "desis/1-otis-potong.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Tadi pagi kami minum kopi panas.",
+    "versi": "desis/1-otis-asli.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B"
+  }
+ },
+ {
+  "id": "desis-7",
+  "jenis": "desis",
+  "judul": "Pasangan 7",
+  "suara": "grace",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Petani itu punya tiga kerbau.",
+    "versi": "desis/2-grace-asli.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Petani itu punya tiga kerbau.",
+    "versi": "desis/2-grace-potong.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B"
+  }
+ },
+ {
+  "id": "desis-8",
+  "jenis": "desis",
+  "judul": "Pasangan 8",
+  "suara": "eleanor",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Petani itu punya tiga kerbau.",
+    "versi": "desis/2-eleanor-asli.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Petani itu punya tiga kerbau.",
+    "versi": "desis/2-eleanor-potong.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "Sama saja"
+  }
+ },
+ {
+  "id": "desis-9",
+  "jenis": "desis",
+  "judul": "Pasangan 9",
+  "suara": "otis",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Kakek pergi ke pasar naik kereta.",
+    "versi": "desis/4-otis-potong.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Kakek pergi ke pasar naik kereta.",
+    "versi": "desis/4-otis-asli.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "Sama saja"
+  }
+ },
+ {
+  "id": "desis-10",
+  "jenis": "desis",
+  "judul": "Pasangan 10",
+  "suara": "diana",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Tadi pagi kami minum kopi panas.",
+    "versi": "desis/1-diana-potong.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Tadi pagi kami minum kopi panas.",
+    "versi": "desis/1-diana-asli.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "Sama saja"
+  }
+ },
+ {
+  "id": "favorit-2",
+  "jenis": "akhir",
+  "judul": "Suara mana yang paling Anda suka?",
+  "suara": null,
+  "klip": [
+   {
+    "label": "Eleanor (Kitten)",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues_favorit/eleanor+halus+akhir/001-1.wav"
+   },
+   {
+    "label": "Eleanor (Kitten)",
+    "teks": "Bapak ada meeting dengan tim marketing, filenya sudah aku download.",
+    "versi": "pepet/kues_favorit/eleanor+halus+akhir/002-1.wav"
+   },
+   {
+    "label": "Grace (Kitten)",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues_favorit/grace+halus+akhir/001-1.wav"
+   },
+   {
+    "label": "Grace (Kitten)",
+    "teks": "Bapak ada meeting dengan tim marketing, filenya sudah aku download.",
+    "versi": "pepet/kues_favorit/grace+halus+akhir/002-1.wav"
+   },
+   {
+    "label": "Diana (Kitten)",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues_favorit/diana+halus+akhir+laju90/001-1.wav"
+   },
+   {
+    "label": "Diana (Kitten)",
+    "teks": "Bapak ada meeting dengan tim marketing, filenya sudah aku download.",
+    "versi": "pepet/kues_favorit/diana+halus+akhir+laju90/002-1.wav"
+   },
+   {
+    "label": "Serena (Kitten)",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues_favorit/serena+halus+akhir/001-1.wav"
+   },
+   {
+    "label": "Serena (Kitten)",
+    "teks": "Bapak ada meeting dengan tim marketing, filenya sudah aku download.",
+    "versi": "pepet/kues_favorit/serena+halus+akhir/002-1.wav"
+   },
+   {
+    "label": "Otis, pria (Kitten)",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues_favorit/otis+halus+akhir/001-1.wav"
+   },
+   {
+    "label": "Otis, pria (Kitten)",
+    "teks": "Bapak ada meeting dengan tim marketing, filenya sudah aku download.",
+    "versi": "pepet/kues_favorit/otis+halus+akhir/002-1.wav"
+   },
+   {
+    "label": "George, pria (Kokoro)",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues_favorit/kokoro-bm_george+halus+akhir+laju108/001-1.wav"
+   },
+   {
+    "label": "George, pria (Kokoro)",
+    "teks": "Bapak ada meeting dengan tim marketing, filenya sudah aku download.",
+    "versi": "pepet/kues_favorit/kokoro-bm_george+halus+akhir+laju108/002-1.wav"
+   },
+   {
+    "label": "Daniel, pria (Kokoro)",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues_favorit/kokoro-bm_daniel+halus+akhir/001-1.wav"
+   },
+   {
+    "label": "Daniel, pria (Kokoro)",
+    "teks": "Bapak ada meeting dengan tim marketing, filenya sudah aku download.",
+    "versi": "pepet/kues_favorit/kokoro-bm_daniel+halus+akhir/002-1.wav"
+   },
+   {
+    "label": "Adam, pria (Kokoro)",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues_favorit/kokoro-am_adam+halus+akhir/001-1.wav"
+   },
+   {
+    "label": "Adam, pria (Kokoro)",
+    "teks": "Bapak ada meeting dengan tim marketing, filenya sudah aku download.",
+    "versi": "pepet/kues_favorit/kokoro-am_adam+halus+akhir/002-1.wav"
+   },
+   {
+    "label": "Jessica (Kokoro)",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues_favorit/kokoro-af_jessica+halus+akhir/001-1.wav"
+   },
+   {
+    "label": "Jessica (Kokoro)",
+    "teks": "Bapak ada meeting dengan tim marketing, filenya sudah aku download.",
+    "versi": "pepet/kues_favorit/kokoro-af_jessica+halus+akhir/002-1.wav"
+   },
+   {
+    "label": "Heart (Kokoro)",
+    "teks": "Selamat pagi, hari ini cuaca cerah dan kamu punya dua jadwal penting.",
+    "versi": "pepet/kues_favorit/kokoro-af_heart+halus+akhir/001-1.wav"
+   },
+   {
+    "label": "Heart (Kokoro)",
+    "teks": "Bapak ada meeting dengan tim marketing, filenya sudah aku download.",
+    "versi": "pepet/kues_favorit/kokoro-af_heart+halus+akhir/002-1.wav"
+   }
+  ],
+  "jawaban": {
+   "favorit": "Jessica (Kokoro)",
+   "kedua": "Serena (Kitten)"
+  }
+ }
+]

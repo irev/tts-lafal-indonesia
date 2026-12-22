@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.dict binary
+# Byte kalimat uji harus tetap supaya SHA-256-nya cocok.
+data/uji/*.txt -text
+lafal/data/kamus/* -text

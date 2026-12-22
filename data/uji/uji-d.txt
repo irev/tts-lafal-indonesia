@@ -1,0 +1,33 @@
+# TERSEGEL. Uji D: banyak k/t/p di akhir kata. {..}=Inggris (..)=nama asing
+Kakek duduk di bawah pohon rindang.
+Bapak tidak masuk kerja karena sakit.
+Anak itu naik ojek ke pasar malam.
+Adik masak sup untuk makan siang.
+Rak buku itu rusak sejak bulan lalu.
+Tidak banyak orang datang ke rapat itu.
+Dia menolak tawaran yang tidak masuk akal.
+Kotak bekal adik tertinggal di atas lemari.
+Jarak rumahku ke kantor cukup dekat.
+Asap tebal muncul dari atap gudang.
+Dokter bilang luka itu cepat sembuh.
+Kapak tua itu masih sangat tajam.
+Minyak goreng naik lagi bulan depan.
+Bebek milik kakek bertelur setiap hari.
+Surat itu tidak sempat kubaca.
+Langit gelap tanda hujan akan turun.
+Ombak besar merusak tambak warga.
+Jeruk ini masak tapi rasanya kecut.
+Lompat tali membuat badan tetap sehat.
+Bapak menolak duduk di kursi belakang.
+Semut hitam merayap di tembok dapur.
+Rakyat berharap harga tidak naik.
+Badak itu berendam di lumpur coklat.
+Tolong letakkan gelas itu di rak.
+Bapak minta {file}nya di{backup} dulu.
+Anak itu asyik main {game} di {laptop}.
+Tidak ada {update} untuk aplikasi itu.
+Dia tidak sempat baca {chat} kamu.
+Naik {flight} pagi lebih cepat sampai.
+Kakak sibuk {meeting} dengan {client} baru.
+Bapak (Robert) naik kapal ke Lombok.
+Berat {package} itu tidak sampai dua kilo.

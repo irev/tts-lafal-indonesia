@@ -1,0 +1,89 @@
+<p class=jenis>Dokumen teknis</p>
+<h1>Dokumen teknis: cara kerja, berkas, dan cara menjalankan</h1>
+<p class=info>23 Desember 2026. Versi 4. Pendamping makalah "Mendekatkan lafal suara Inggris ke bahasa Indonesia tanpa melatih ulang model". Menggantikan lampiran "Kode Prototipe &amp; Sumber Bahan Unduhan".</p>
+<p>Semua letak berkas dihitung dari folder utama repo. Paket <code>lafal</code> dapat dipasang di proyek lain; folder <code>skrip</code>, <code>data</code>, dan <code>makalah</code> hanya untuk penelitian.</p>
+
+<h2>1. Alur program</h2>
+<table><thead><tr><th>Tahap</th><th>Berkas</th><th>Masukan dan keluaran</th></tr></thead><tbody>
+<tr><td>Deteksi bahasa</td><td><code>lafal/deteksi.py</code></td><td>Kalimat → bahasa dan skor tiap kata atau potongan kata</td></tr>
+<tr><td>Fonem</td><td><code>lafal/kitten.py</code> (kelas <code>Speaker</code>), <code>lafal/g2p.py</code>, <code>lafal/bunyi.py</code></td><td>Kalimat berlabel → satu urutan IPA</td></tr>
+<tr><td>Sintesis Kitten</td><td><code>lafal/kitten.py</code> (kelas <code>Voice</code>)</td><td>IPA → gelombang suara 24 kHz dan durasi tiap simbol</td></tr>
+<tr><td>Sintesis Kokoro</td><td><code>lafal/kokoro.py</code></td><td>Sama, memakai PyTorch</td></tr>
+<tr><td>Haluskan desis</td><td><code>lafal/hembusan.py</code></td><td>Gelombang dan durasi → gelombang dengan t, p, k, j, c dan akhir kata yang lebih halus</td></tr>
+<tr><td>Antarmuka</td><td><code>lafal/suara.py</code> (kelas <code>Lafal</code>)</td><td>Teks biasa → gelombang suara, dengan setelan terbaik tiap suara</td></tr></tbody></table>
+
+<h2>2. Deteksi bahasa</h2>
+<p>Urutan keputusan untuk tiap kata:</p>
+<ol><li>Frasa tetap, misalnya "air conditioner" → Inggris.</li><li>Nama di <code>lafal/data/nama.tsv</code> → sesuai isinya.</li><li>Kata tugas (<code>LOCK</code>), serapan (<code>LOAN</code>), dan kata lokal (<code>LOCAL</code>) → Indonesia.</li><li>Imbuhan: bila akarnya Inggris dengan skor di atas 1,69 (0,69 bila ada tanda hubung), kata dipecah. Contoh: <code>di|download</code>, <code>nge|share</code>, <code>file|nya</code>.</li><li>Selain itu, hitung skor.</li></ol>
+<pre><code>s = lambda * ln((f_en + 0,3) / (f_id + 0,3)) + (1 - lambda) * skor_huruf
+    lambda = f / (f + 1), dengan f = frekuensi terbesar per sejuta kata
+tidak ada di kamus Inggris                       : s = min(s, 0)
+ada di kamus Inggris, tidak di kamus Indonesia   : s + 2,5
+ada di daftar kata Inggris umum                  : s + 2,0
+ada di kamus Indonesia                           : s - 1,5
+hasil dibatasi antara -6 dan +6</code></pre>
+<p>Skor lalu digabung dengan pengaruh tetangga (forward-backward dua keadaan). Tanda baca memutus pengaruh itu.</p>
+<table><thead><tr><th>Pengaturan</th><th class=n>Nilai</th><th>Arti</th></tr></thead><tbody>
+<tr><td><code>STAY</code> / <code>SWITCH</code></td><td class=n>0,70 / 0,30</td><td>Peluang tetap atau berpindah bahasa. Nilai awal 0,85/0,15 terlalu condong ke Indonesia</td></tr><tr><td><code>EN_ABOVE</code></td><td class=n>1,39</td><td>Skor akhir minimal untuk dibaca secara Inggris. Di bawahnya dibaca secara Indonesia</td></tr></tbody></table>
+
+<h2>3. Fonem dan bunyi</h2>
+<table><thead><tr><th>Aturan</th><th>Alasan</th></tr></thead><tbody>
+<tr><td>Kata Indonesia: g2p-id. Tekanan dipindah ke tepat sebelum vokal: <code>ˈnanti</code> → <code>nˈanti</code></td><td>Kebiasaan data latih. Pada percobaan dengan Amy, letak yang salah memunculkan vokal liar di depan kata</td></tr>
+<tr><td><code>ʔ</code> → <code>k</code></td><td>k akhir hilang: "nenek" terdengar "nene"</td></tr>
+<tr><td><code>tʃ</code> → <code>ʧ</code>, <code>dʒ</code> → <code>ʤ</code></td><td>Simbol tunggal yang dikenal Kitten dan Kokoro</td></tr>
+<tr><td>Kata Inggris: espeak-ng en-us per frasa, lalu diubah ke gaya misaki (<code>aɪ</code> → <code>I</code>, <code>oʊ</code> → <code>O</code>, dan seterusnya)</td><td>Format fonem yang dipakai saat model dilatih</td></tr>
+<tr><td>Simbol di luar kosakata menghentikan program</td><td>Supaya tidak ada bunyi yang hilang diam-diam</td></tr></tbody></table>
+
+<h2>4. Penghalus desis</h2>
+<ol><li>Untuk tiap t, p, k kata Indonesia sebelum vokal, cari letupan mulai 90 ms sebelum penanda simbol. Letupan sebenarnya muncul sekitar 40 ms lebih awal dari penanda durasi.</li><li>Awal vokal adalah saat energi di bawah 700 Hz mencapai 30% puncak vokalnya.</li><li>Fungsi <code>cut</code> (versi pertama) menyisakan 14 ms setelah letupan dan 5 ms sebelum vokal, bila jaraknya di atas 28 ms.</li><li>Fungsi <code>soften</code> (versi kedua) menyisakan sekitar 12 ms, lalu memelankannya sampai target: t −18,5 dB, p −27 dB, k −21 dB terhadap vokal. Target diukur dari dua suara Indonesia dengan <code>skrip/ukur_bunyi_awal.py</code>.</li><li>Bila sebelum letupan senyap, jeda sampai 25 ms ditambahkan supaya iramanya terjaga.</li></ol>
+<p><b>Akhir kata.</b> Fungsi <code>close_finals</code> melemahkan letupan k, t, p di akhir kata Indonesia sampai −38 dB terhadap vokal, bila bunyi sesudahnya bukan vokal. Panjang audio tidak berubah. Targetnya diukur dengan <code>skrip/ukur_bunyi_akhir.py</code>.</p>
+<p><b>j dan c.</b> Fungsi <code>soften_affricates</code> melemahkan desis di atas 2–3 kHz sampai −8 dB (j) atau +3 dB (c) terhadap vokal, paling banyak 18 dB, dan memendekkan c yang jauh lebih panjang dari 38 ms. Targetnya diukur dengan <code>skrip/ukur_bunyi_jc.py</code>.</p>
+<p><b>Awal kalimat.</b> Setelah jeda, k, t, dan p dilembutkan lebih sedikit supaya tidak hilang. <b>r.</b> Campuran gaya bahasa lain diukur dengan <code>skrip/ukur_bunyi_r.py</code>.</p>
+<p>Pada baris perintah, tambahkan <code>+potong</code> untuk versi pertama atau <code>+halus</code> untuk versi kedua. <code>+halus6</code> berarti 6 dB lebih keras dari target. <code>+akhir2</code> mengaktifkan perbaikan akhir kata; <code>+akhir</code> adalah versi awal yang kadang memotong bunyi pertama kata berikutnya. <code>+jc</code> mengaktifkan perbaikan j dan c. <code>+aman4_10_22</code> adalah setelan aman: k 4 dB lebih keras dari target, k, t, p setelah jeda 10 dB lebih keras, dan 22 ms desisnya dipertahankan. <code>+es100-0</code> memakai gaya Spanyol pada satu tahap model, hanya untuk Kitten. <code>+laju90</code> berarti tempo 0,9 kali, dan berlaku untuk Kitten serta Kokoro.</p>
+
+<h2>5. Menjalankan</h2>
+<p>Kokoro memerlukan PyTorch: <code>pip install -e ".[kokoro]"</code>. Audio dan transkripsi baru disimpan di <code>keluaran/</code>. Model disimpan di <code>~/.lafal/model</code>, atau di folder pada variabel <code>LAFAL_MODEL</code>.</p>
+<table><thead><tr><th>Keperluan</th><th>Perintah</th></tr></thead><tbody><tr><td>Memasang</td><td><code>pip install -e ".[penelitian]"</code></td></tr>
+<tr><td>Mengunduh model</td><td><code>lafal unduh --semua</code></td></tr>
+<tr><td>Mengucapkan satu kalimat</td><td><code>lafal ucapkan "Halo, apa kabar?" --suara eleanor -o hasil.wav</code></td></tr>
+<tr><td>Audio Kitten dan pembanding</td><td><code>python skrip/buat_audio.py uji-e.txt "eleanor+halus+akhir2,piper-id"</code></td></tr>
+<tr><td>Fonem untuk Kokoro</td><td><code>python skrip/ekspor_fonem.py uji-e.txt</code></td></tr>
+<tr><td>Audio Kokoro</td><td><code>python skrip/buat_audio_kokoro.py uji-e.txt "bm_george+halus+akhir2+laju108"</code></td></tr>
+<tr><td>Ukur CER</td><td><code>python skrip/ukur_cer.py uji-e.txt</code></td></tr>
+<tr><td>Nilai deteksi bahasa</td><td><code>python skrip/nilai_deteksi.py uji-a.txt</code></td></tr>
+<tr><td>Uji kata mirip (tari/dari)</td><td><code>python skrip/uji_pasangan.py "grace,grace+halus"</code></td></tr>
+<tr><td>Kuesioner</td><td><code>python kuesioner/server.py</code></td></tr>
+<tr><td>Hitung ulang angka makalah</td><td><code>python makalah/angka.py</code>, <code>python makalah/lampiran.py</code>, lalu <code>python makalah/buat.py</code></td></tr>
+<tr><td>Cetak PDF</td><td><code>pwsh makalah/cetak.ps1</code></td></tr></tbody></table>
+<p>Dalam berkas kalimat, <code>{kata}</code> menandai kata Inggris, <code>(nama)</code> nama asing, dan <code>&lt;kata&gt;</code> serapan yang boleh dibaca dengan dua cara. Tanda ini hanya dipakai untuk penilaian; pendeteksi tidak melihatnya. Pengukuran CER membutuhkan <code>whisper-server</code> dari whisper.cpp; isi letaknya di variabel <code>WHISPER_SERVER</code>.</p>
+
+<h2>6. Berkas data</h2>
+<table><thead><tr><th>Berkas</th><th>Isi</th><th>Sumber</th><th>Lisensi</th></tr></thead><tbody>
+<tr><td><code>lafal/data/kamus/id_50k.txt</code>, <code>en_50k.txt</code></td><td>50.000 kata dan frekuensinya per bahasa, dari subtitle film</td><td>FrequencyWords</td><td>CC BY-SA 4.0</td></tr>
+<tr><td><code>lafal/data/kamus/cmudict.dict</code></td><td>Sekitar 135.000 kata Inggris</td><td>CMUdict</td><td>Bergaya BSD</td></tr>
+<tr><td><code>lafal/data/kamus/lexicon_id.tsv</code></td><td>27.578 kata Indonesia</td><td>bookbot g2p_id</td><td>Apache-2.0</td></tr>
+<tr><td><code>lafal/data/kamus/schwa_dict.csv</code></td><td>17.888 kata dengan e pepet</td><td>Wikidepia g2p-id</td><td>MIT</td></tr>
+<tr><td><code>lafal/data/nama.tsv</code></td><td>Nama orang, merek, dan kota, beserta cara bacanya</td><td>Ditulis sendiri</td><td>Milik sendiri</td></tr>
+<tr><td><code>data/hasil/transkripsi/</code></td><td>Tulisan Whisper untuk semua audio yang diukur</td><td>Hasil penelitian</td><td>Milik sendiri</td></tr><tr><td><code>data/hasil/penilaian.json</code></td><td>Penilaian pendengar, tanpa identitas dan catatan bebas</td><td>Hasil penelitian</td><td>Milik sendiri</td></tr></tbody></table>
+
+<h2>7. Model</h2>
+<table><thead><tr><th>Model</th><th>Ukuran</th><th>Lisensi</th><th>Kecepatan di CPU</th></tr></thead><tbody>
+<tr><td>Kitten TTS 2 Mini, ONNX int8<br>Revisi <code>8e89ae2a</code>, SHA-256 <code>fa821c1c…</code></td><td>83 MB, ditambah 6 MB gaya suara Inggris</td><td>Apache-2.0</td><td>Median 0,86 detik per kalimat; 0,29 detik per detik audio</td></tr>
+<tr><td>Kokoro-82M v1.0, PyTorch<br>Revisi <code>f3ff3571</code>, SHA-256 <code>496dba11…</code></td><td>327 MB, ditambah 0,5 MB per suara</td><td>Apache-2.0</td><td>Median 1,25 detik per kalimat; 0,32 detik per detik audio</td></tr></tbody></table>
+<p>Kecepatan diukur pada 15 kalimat di Ryzen 7 5700G dengan 4 thread. Angka Kitten mencakup deteksi bahasa, fonem, dan desis versi pertama; angka Kokoro hanya sintesisnya.</p>
+<p><b>Peringatan lisensi.</b> Salinan g2p-id yang dipakai (<code>dict.json</code> dan model BERT) berlisensi CC BY-NC-SA 4.0, yaitu nonkomersial. espeak-ng berlisensi GPL-3.0. Keduanya perlu diselesaikan sebelum hasilnya dijual atau disebarkan. Pengganti g2p-id yang lebih bebas tersedia, tetapi ketepatan huruf e harus diukur ulang.</p>
+
+<h2>8. Kuesioner</h2>
+<p>Server hanya dapat dibuka dari komputer yang sama. Jawaban tersimpan di <code>kuesioner/jawaban.db</code> (SQLite):</p>
+<table><thead><tr><th>Tabel</th><th>Kolom</th><th>Isi</th></tr></thead><tbody><tr><td><code>jawaban</code></td><td><code>butir, bidang, nilai, waktu</code></td><td>Jawaban terakhir tiap pertanyaan</td></tr><tr><td><code>log</code></td><td><code>id, butir, bidang, nilai, waktu</code></td><td>Semua perubahan, berurutan</td></tr></tbody></table>
+<p>Kunci nama suara ada di <code>kuesioner/butir.json</code>.</p>
+
+<h2>9. Kumpulan uji</h2>
+<p>Kelima kumpulan di bawah <b>sudah dibuka</b>. Untuk penyetelan berikutnya, tulis kumpulan baru dan catat hash-nya sebelum mulai.</p>
+<table><thead><tr><th>Berkas</th><th class=n>Kalimat</th><th>Awal SHA-256</th></tr></thead><tbody><tr><td><code>uji-a.txt</code> (Uji A)</td><td class=n>100</td><td><code>2e34071991256251</code></td></tr><tr><td><code>uji-b.txt</code> (Uji B)</td><td class=n>40</td><td><code>a7376ba810f5c155</code></td></tr><tr><td><code>uji-c.txt</code> (Uji C)</td><td class=n>34</td><td><code>10908e28024cb97c</code></td></tr><tr><td><code>uji-d.txt</code> (Uji D)</td><td class=n>32</td><td><code>18082576cd018c9c</code></td></tr><tr><td><code>uji-e.txt</code> (Uji E)</td><td class=n>32</td><td><code>77f1a94e1bfa8ee4</code></td></tr></tbody></table>
+
+<h2>10. Kesalahan yang diketahui</h2>
+<ul><li>Perbaikan j dan c menaikkan CER Grace pada Uji E dari [[E_gr0]]% menjadi [[E_gr]]% (belum pasti). Untuk Grace, pakai <code>+halus+akhir2</code> sampai ada penilaian pendengar.</li><li>r sebelum konsonan ("pergi") masih terdengar Inggris pada semua suara selain Grace dengan gaya Spanyol.</li><li>Dengan suara Diana, "Kakek" di awal kalimat masih terdengar "Akek".</li><li>Whisper kadang menulis kalimat yang tidak diucapkan, misalnya "Terima kasih telah menonton!". Bila CER satu kalimat sangat tinggi, transkripsikan ulang audionya dengan jeda senyap 0,3 detik di depan.</li><li>Untuk Diana, desis versi kedua sedikit menurunkan kejelasan pada Uji C, walau pendengar menyukainya.</li><li>Perbaikan j, c, dan r belum dinilai pendengar.</li><li>Pendeteksi membaca <i>folder, pause, volume, trailer, server,</i> dan <i>mode</i> secara Indonesia. Sebagian memang lazim begitu; perlu diputuskan menurut pemakaiannya.</li><li><i>Iwan</i> dibaca secara Inggris. <i>Orderan</i> dan <i>diresize</i> tidak terpecah.</li><li>Angka, uang, jam, dan singkatan belum diuji dengan suara ini.</li></ul>
+
+<h2>11. Pekerjaan lanjutan</h2>
+<ol><li>Uji angka, jam, uang, dan singkatan setelah teksnya dirapikan.</li><li>Ganti g2p-id dan espeak-ng dengan komponen yang lisensinya lebih bebas, lalu ukur ulang.</li><li>Uji dengan 8 sampai 10 pendengar.</li></ol>

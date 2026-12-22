@@ -1,0 +1,12 @@
+__pycache__/
+.pytest_cache/
+.venv/
+*.egg-info/
+build/
+dist/
+keluaran/
+model/
+kuesioner/jawaban.db
+kuesioner/butir.json
+makalah/sumber/*.html
+!makalah/sumber/*.isi.html
