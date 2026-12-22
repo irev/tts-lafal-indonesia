@@ -1040,6 +1040,292 @@
   }
  },
  {
+  "id": "jc-1",
+  "jenis": "jc",
+  "judul": "J dan C 1",
+  "suara": "grace",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Cucu kakek belajar mencuci baju.",
+    "versi": "pepet/jcr/grace+halus+akhir2/002-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Cucu kakek belajar mencuci baju.",
+    "versi": "pepet/jcr/grace+halus+jc+aman4_10_22+akhir2/002-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "A",
+   "desis": "Sedikit"
+  }
+ },
+ {
+  "id": "jc-2",
+  "jenis": "jc",
+  "judul": "J dan C 2",
+  "suara": "otis",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Jalan ini cukup jauh.",
+    "versi": "pepet/jcr/otis+halus+akhir2/003-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Jalan ini cukup jauh.",
+    "versi": "pepet/jcr/otis+halus+jc+aman4_10_22+akhir2/003-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B",
+   "desis": "Sedikit"
+  }
+ },
+ {
+  "id": "jc-3",
+  "jenis": "jc",
+  "judul": "J dan C 3",
+  "suara": "eleanor",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Jangan lupa cuci tangan.",
+    "versi": "pepet/jcr/eleanor+halus+akhir2/001-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Jangan lupa cuci tangan.",
+    "versi": "pepet/jcr/eleanor+halus+jc+aman4_10_22+akhir2/001-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B",
+   "desis": "Sudah hilang"
+  }
+ },
+ {
+  "id": "jc-4",
+  "jenis": "jc",
+  "judul": "J dan C 4",
+  "suara": "serena",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Jalan ini cukup jauh.",
+    "versi": "pepet/jcr/serena+halus+jc+aman4_10_22+akhir2/003-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Jalan ini cukup jauh.",
+    "versi": "pepet/jcr/serena+halus+akhir2/003-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "A",
+   "desis": "Sudah hilang"
+  }
+ },
+ {
+  "id": "jc-5",
+  "jenis": "jc",
+  "judul": "J dan C 5",
+  "suara": "eleanor",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Jalan ini cukup jauh.",
+    "versi": "pepet/jcr/eleanor+halus+akhir2/003-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Jalan ini cukup jauh.",
+    "versi": "pepet/jcr/eleanor+halus+jc+aman4_10_22+akhir2/003-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B",
+   "desis": "Sudah hilang"
+  }
+ },
+ {
+  "id": "jc-6",
+  "jenis": "jc",
+  "judul": "J dan C 6",
+  "suara": "otis",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Jangan lupa cuci tangan.",
+    "versi": "pepet/jcr/otis+halus+akhir2/001-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Jangan lupa cuci tangan.",
+    "versi": "pepet/jcr/otis+halus+jc+aman4_10_22+akhir2/001-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B",
+   "desis": "Sedikit"
+  }
+ },
+ {
+  "id": "jc-7",
+  "jenis": "jc",
+  "judul": "J dan C 7",
+  "suara": "diana",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Cucu kakek belajar mencuci baju.",
+    "versi": "pepet/jcr/diana+halus+jc+aman4_10_22+akhir2+laju90/002-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Cucu kakek belajar mencuci baju.",
+    "versi": "pepet/jcr/diana+halus+akhir2+laju90/002-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B",
+   "desis": "Sedikit"
+  }
+ },
+ {
+  "id": "jc-8",
+  "jenis": "jc",
+  "judul": "J dan C 8",
+  "suara": "diana",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Jangan lupa cuci tangan.",
+    "versi": "pepet/jcr/diana+halus+jc+aman4_10_22+akhir2+laju90/001-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Jangan lupa cuci tangan.",
+    "versi": "pepet/jcr/diana+halus+akhir2+laju90/001-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B",
+   "desis": "Sudah hilang"
+  }
+ },
+ {
+  "id": "jc-9",
+  "jenis": "jc",
+  "judul": "J dan C 9",
+  "suara": "grace",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Jangan lupa cuci tangan.",
+    "versi": "pepet/jcr/grace+halus+jc+aman4_10_22+akhir2/001-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Jangan lupa cuci tangan.",
+    "versi": "pepet/jcr/grace+halus+akhir2/001-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B",
+   "desis": "Sudah hilang"
+  }
+ },
+ {
+  "id": "jc-10",
+  "jenis": "jc",
+  "judul": "J dan C 10",
+  "suara": "serena",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Cucu kakek belajar mencuci baju.",
+    "versi": "pepet/jcr/serena+halus+akhir2/002-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Cucu kakek belajar mencuci baju.",
+    "versi": "pepet/jcr/serena+halus+jc+aman4_10_22+akhir2/002-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B",
+   "desis": "Sudah hilang"
+  }
+ },
+ {
+  "id": "er-1",
+  "jenis": "er",
+  "judul": "R 1",
+  "suara": "grace",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Kerbau pergi ke warung.",
+    "versi": "pepet/jcr/grace+halus+jc+aman4_10_22+akhir2+es100-0/004-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Kerbau pergi ke warung.",
+    "versi": "pepet/jcr/grace+halus+jc+aman4_10_22+akhir2/004-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "A",
+   "aksen": "Tidak"
+  }
+ },
+ {
+  "id": "er-2",
+  "jenis": "er",
+  "judul": "R 2",
+  "suara": "grace",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Harga kertas turun terus.",
+    "versi": "pepet/jcr/grace+halus+jc+aman4_10_22+akhir2+es100-0/005-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Harga kertas turun terus.",
+    "versi": "pepet/jcr/grace+halus+jc+aman4_10_22+akhir2/005-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "A",
+   "aksen": "Tidak"
+  }
+ },
+ {
+  "id": "er-3",
+  "jenis": "er",
+  "judul": "R 3",
+  "suara": "grace",
+  "klip": [
+   {
+    "label": "A",
+    "teks": "Kerja keras itu penting.",
+    "versi": "pepet/jcr/grace+halus+jc+aman4_10_22+akhir2/006-1.wav"
+   },
+   {
+    "label": "B",
+    "teks": "Kerja keras itu penting.",
+    "versi": "pepet/jcr/grace+halus+jc+aman4_10_22+akhir2+es100-0/006-1.wav"
+   }
+  ],
+  "jawaban": {
+   "pilihan": "B",
+   "aksen": "Tidak"
+  }
+ },
+ {
   "id": "desis-1",
   "jenis": "desis",
   "judul": "Pasangan 1",

@@ -24,7 +24,7 @@ def test_pilihan():
 def test_kalimat_uji_tidak_berubah():
     for l in (UJI / "SHA256SUMS").read_text().splitlines(): h, f = l.split(" *"); assert hashlib.sha256((UJI / f).read_bytes()).hexdigest() == h
 
-@pytest.mark.parametrize("nama,versi,persen", [("uji-d", "eleanor+halus+akhir", 2.3), ("uji-e", "piper-id", 2.4), ("uji-c", "grace+halus", 1.3)])
+@pytest.mark.parametrize("nama,versi,persen", [("uji-d", "eleanor+halus+akhir", 2.3), ("uji-e", "piper-id", 2.4), ("uji-c", "grace+halus", 1.3), ("uji-f", "grace+halus+akhir2+es100-0", 0.5)])
 def test_angka_makalah(nama, versi, persen):
     M = muat(f"{nama}.txt", json.loads((HASIL / f"transkripsi/{nama}.json").read_text(encoding="utf-8")))[3]; assert round(100 * M[versi].mean(), 1) == persen
 

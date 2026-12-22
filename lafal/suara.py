@@ -8,7 +8,7 @@ from .pilihan import pilihan
 from .unduh import WAJIB, kurang
 AMAN = "+halus+jc+aman4_10_22+akhir2"
 # Setelan terbaik tiap suara menurut pengukuran dan pendengar sampai saat ini.
-SUARA = {"eleanor": "eleanor" + AMAN, "grace": "grace+halus+akhir2", "serena": "serena" + AMAN, "diana": "diana" + AMAN + "+laju90", "otis": "otis" + AMAN}
+SUARA = {"eleanor": "eleanor" + AMAN, "grace": "grace+halus+akhir2+es100-0", "serena": "serena" + AMAN, "diana": "diana+halus+akhir2+laju90", "otis": "otis" + AMAN}
 SUARA_KOKORO = {"george": "bm_george" + AMAN + "+laju108", "daniel": "bm_daniel" + AMAN, "jessica": "af_jessica" + AMAN, "adam": "am_adam" + AMAN}
 
 class Lafal:

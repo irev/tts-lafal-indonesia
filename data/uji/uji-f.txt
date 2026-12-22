@@ -1,0 +1,33 @@
+# TERSEGEL. Uji F: setelan per suara menurut pilihan pendengar. {..}=Inggris (..)=nama asing
+Kerabat kami datang dari kampung sebelah.
+Pertanyaan guru itu cukup membingungkan.
+Burung merpati terbang melintasi lapangan.
+Jembatan gantung itu bergoyang tertiup angin.
+Cangkir keramik itu retak di bagian bawah.
+Kardus bekas ditumpuk dekat gudang.
+Sersan itu memberi perintah dengan tegas.
+Kemarin sore hujan turun deras sekali.
+Jagung bakar paling enak dimakan hangat.
+Para pekerja beristirahat di bawah tenda.
+Tersangka kabur lewat pintu belakang.
+Cahaya lampu jalan mulai meredup.
+Kursus menjahit dibuka setiap hari Sabtu.
+Pertunjukan wayang berlangsung sampai subuh.
+Karung beras itu terlalu berat untukku.
+Jaring laba-laba menempel di sudut kamar.
+Perjalanan menuju puncak memakan waktu lama.
+Kelinci putih itu melompat ke semak.
+Cermin besar tergantung di ruang tengah.
+Tukang cukur itu ramah kepada pelanggan.
+Perban lukanya harus diganti setiap pagi.
+Kompas tua milik kakek masih berfungsi.
+Surat kabar pagi belum dikirim.
+Tercatat sebelas orang hadir dalam pertemuan.
+Tolong {print} dokumen kerja sama itu.
+Jadwal {training} berubah jadi hari Jumat.
+Kartu {member} aku sudah {expired}.
+Pergi ke {gym} dulu, nanti aku kabari.
+{Password}nya harus kamu {reset} sekarang.
+Cari {parking area} yang dekat dengan {airport}.
+Warna {background} itu kurang cerah.
+(Kevin) kerja di perusahaan {startup}.
