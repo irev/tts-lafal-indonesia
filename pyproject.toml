@@ -7,7 +7,8 @@ name = "tts-lafal-indonesia"
 dynamic = ["version"]
 description = "Suara TTS Inggris yang membaca bahasa Indonesia tanpa melatih ulang model"
 readme = "README.md"
-license-files = ["ATRIBUSI.md", "lisensi/*"]
+license = "MIT AND CC-BY-SA-4.0 AND Apache-2.0 AND BSD-2-Clause"
+license-files = ["LICENSE", "ATRIBUSI.md", "lisensi/*"]
 requires-python = ">=3.11"
 dependencies = ["numpy>=2", "onnxruntime>=1.20", "piper-tts>=1.9"]
 

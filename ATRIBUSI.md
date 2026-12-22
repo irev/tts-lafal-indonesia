@@ -1,5 +1,7 @@
 # Atribusi dan lisensi komponen
 
+Kode repo ini berlisensi MIT, sedangkan makalah serta data ujinya CC BY 4.0. Daftar di bawah memuat komponen pihak ketiga.
+
 Uraian lengkapnya ada di `makalah/pdf/lisensi.pdf` pada repo. Dokumen ini bukan nasihat hukum.
 
 ## Ikut di dalam repo dan paket

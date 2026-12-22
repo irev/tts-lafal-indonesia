@@ -75,4 +75,12 @@ Semua tabel CER dihitung ulang dari transkripsi yang tersimpan, kecuali Tabel 2 
 
 ## Lisensi
 
-Lisensi untuk kode dan naskah di repo ini belum ditetapkan. Sampai ada berkas `LICENSE`, hak cipta tetap pada pemiliknya. Komponen pihak ketiga mengikuti [lisensinya masing-masing](ATRIBUSI.md).
+| Bagian | Lisensi |
+|---|---|
+| Kode (`lafal/`, `skrip/`, `kuesioner/`, `tests/`, dan program di `makalah/`) | [MIT](LICENSE) |
+| Makalah dan dokumen (`makalah/pdf/`, `makalah/sumber/`), serta kalimat uji dan hasil (`data/`) | [CC BY 4.0](LICENSE-CC-BY-4.0) |
+| Kamus di `lafal/data/kamus/`, bagian kode yang diadaptasi, dan model yang diunduh | [Lisensi masing-masing](ATRIBUSI.md) |
+
+Lisensi ini juga berlaku untuk rilis v0.1.0, yang terbit sebelum berkas lisensinya ditambahkan.
+
+**Lisensi MIT hanya mencakup kode repo ini.** Kamus fonem Indonesia yang wajib diunduh berlisensi CC BY-NC-SA 4.0 (nonkomersial), dan espeak-ng berlisensi GPL-3.0. Untuk pemakaian komersial, ganti dulu kamus fonemnya dan penuhi atau hindari kewajiban GPL.
